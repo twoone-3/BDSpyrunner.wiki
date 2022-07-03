@@ -34,7 +34,7 @@ from mc import *
 def onUseItem(e):
     p = e['Player']
     pos = p.pos
-    print(p.name + '在' + str(pos) + '使用了物品)
+    print(p.name + '在' + str(pos) + '使用了物品')
     p.sendText(p.name + '在' + str(pos) + '使用了物品')
 setListener('onUseItem', onUseItem)
 ```

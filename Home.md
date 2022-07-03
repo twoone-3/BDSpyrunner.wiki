@@ -1,5 +1,3 @@
-# 索引
-[简体中文](/Home.md.md) | [English](/Home.md)  
 ![Liscense](https://img.shields.io/github/license/twoone-3/BDSpyrunner)
 ![Downloads](https://img.shields.io/github/downloads/twoone-3/BDSpyrunner/total)
 ![Release](https://img.shields.io/github/v/release/twoone-3/BDSpyrunner)
@@ -19,13 +17,13 @@
 ## 💻构建
 - 在命令行键入以下内容
   ```bash
-  git clone https://github.com/twoone-3/BDSpyrunner
+  git clone https://github.com/twoone-3/BDSpyrunner --depth=1
   ```
 - 使用VS2022打开BDSpyrunner.sln，即可进行构建
 - 如果BDS存放在名为'BDS'的与项目文件夹目录的文件夹内，则生成项目后将自动复制插件到plugins目录
 
 ## 🧑‍💻开发插件
-- [开发插件](/Devlopment.md)
+- [开发插件](/twoone-3/BDSpyrunner/wiki/Devlopment.md)
 
 ## ☎️联系我们
 - [QQ群](https://jq.qq.com/?_wv=1027&k=pjvwGNly)

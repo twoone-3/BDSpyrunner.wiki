@@ -24,7 +24,7 @@
 
 ## 🧑‍💻开发插件
 - [开发插件](/twoone-3/BDSpyrunner/wiki/Devlopment)
-- [API参考](/twoone-3/BDSpyrunner/blob/Example/mc.pyi)
+- [API参考](/twoone-3/BDSpyrunner/blob/master/Example/mc.pyi)
 
 ## ☎️联系我们
 - [QQ群](https://jq.qq.com/?_wv=1027&k=pjvwGNly)

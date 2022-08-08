@@ -7,262 +7,345 @@
 ## onJoin
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
 
 ## onPreJoin
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
-  - Player:Player
+  - IP
+  - Player
+  - XUID
 
 ## onLeft
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
 
 ## onRespawn
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
 
 ## onPlayerDie
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Cause
+  - Entity
+  - Player
 
 ## onPlayerCmd
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - Command
+  - isSuccess
+  - FullCode
 
 ## onChat
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - Message
 
 ## onChangeDim
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - ToDimensionId
 
 ## onJump
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
 
 ## onSneak
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - IsSneaking
 
 ## onAttackEntity
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - Target
 
 ## onAttackBlock
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - ItemStack
+  - Player
 
 ## onUseItem
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - ItemStack
 
 ## onUseItemOn
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - ItemStack
+  - BlockInstance
+  - Face
 
 ## onTakeItem
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - ItemEntity
+  - ItemStack
 
 ## onDropItem
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - ItemStack
 
 ## onEat
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - FoodItem
 
 ## onConsumeTotem
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
 
 ## onEffectChanged
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - Effect
+  - EventType
 
 ## onStartDestroyBlock
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - BlockInstance
 
 ## onDestroyBlock
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - BlockInstance
 
 ## onPlaceBlock
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - BlockInstance
 
 ## onOpenContainer
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - Player
+  - Container
 
 ## onCloseContainer
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - Player
+  - Container
 
 ## onInventoryChange
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - NewItemStack
+  - Player
+  - PreviousItemStack
+  - Slot
 
 ## onMove
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - Pos
 
 ## onChangeSprinting
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - IsSprinting
 
 ## onSetArmor
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - Slot
+  - ArmorItem
 
 ## onUseRespawnAnchor
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - BlockInstance
 
 ## onOpenContainerScreen
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
 
 ## onMobDie
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Mob
+  - Cause
+  - Entity
 
 ## onMobHurt
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Mob
+  - Damage
+  - Cause
+  - Entity
 
 ## onEntityExplode
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Actor
+  - Pos
+  - Dim
+  - Radius
+  - MaxResistance
+  - Breaking
+  - Fire
 
 ## onProjectileHitEntity
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Target
+  - Source
 
 ## onWitherBossDestroy
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - WitherBoss
+  - Min
+  - Max
 
 ## onRide
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Rider
+  - Vehicle
 
 ## onStepOnPressurePlate
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Actor
+  - BlockInstance
 
 ## onSpawnProjectile
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Shooter
+  - Type
 
 ## onProjectileCreated
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Shooter
+  - Projectile
 
 ## onNpcCmd
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Npc
+  - Player
+  - Command
 
 ## onChangeArmorStand
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - ArmorStand
+  - Player
+  - Slot
 
 ## onEntityTransformation
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - EntityId
+  - AfterEntity
 
 ## onBlockInteracted
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - BlockInstance
 
 ## onBlockChanged
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - PreviousBlockInstance
+  - NewBlockInstance
 
 ## onBlockExplode
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - Radius
+  - MaxResistance
+  - Breaking
+  - Fire
 
 ## onBlockExploded
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - ExplodeSource
 
 ## onFireSpread
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Target
+  - DimentionId
 
 ## onCmdBlockExecute
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - Command
+  - IsMineCart
+  - MineCart
 
 ## onContainerChange
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - Actor
+  - Container
+  - Slot
+  - PreviousItemStack
+  - NewItemStack
 
 ## onProjectileHitBlock
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - Source
 
 ## onRedStoneUpdate
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - RedStonePower
+  - IsActivated
 
 ## onHopperSearchItem
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - IsMineCart
+  - HopperBlock
+  - MineCartPos
+  - DimentionId
 
 ## onHopperPushOut
 - 拦截可否：否

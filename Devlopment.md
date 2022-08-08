@@ -3,7 +3,6 @@
 - 熟练掌握了Python3的相关知识，如果未掌握可前往[菜鸟教程](https://www.runoob.com/python3/python3-tutorial.html)学习。
 ## 环境
 - 下载vscode并安装python扩展
-## 开发包
 - 将仓库中的mc.pyi放入py文件夹
 - 使用vscode打开py文件夹，即可自动补全代码
 ## 开始

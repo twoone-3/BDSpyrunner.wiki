@@ -1,14 +1,14 @@
 # 开发插件
 ## 要求
-- 熟练掌握了Python3的相关知识，如果未掌握可前往[菜鸟教程](https://www.runoob.com/python3/python3-tutorial.html)学习。
+- 熟练掌握了`Python3`的相关知识，如果未掌握可前往[菜鸟教程](https://www.runoob.com/python3/python3-tutorial.html)学习。
 ## 环境
-- 下载vscode并安装python扩展
-- 将仓库中的mc.pyi放入py文件夹
-- 使用vscode打开py文件夹，即可自动补全代码
+- 下载`Visual Studio Code`并安装`Python`和`PyLance`扩展
+- 将仓库中的`mc.pyi`放入`py`文件夹
+- 使用`Visual Studio Code`打开`py`文件夹，即可自动补全代码
 ## 开始
 如果你已经了满足上面的要求就可以开始写插件了
 ### 1. 创建新文件
-在plugins/py目录下创建myplugin.py，键入以下内容:
+在`plugins/py`目录下创建`myplugin.py`，键入以下内容:
 ```py
 import mc
 help(mc)

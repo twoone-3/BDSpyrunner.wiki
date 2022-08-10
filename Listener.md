@@ -350,100 +350,65 @@
 ## onHopperPushOut
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Pos
+  - DimentionId
 
 ## onPistonTryPush
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - PistonBlockInstance
+  - TargetBlockInstance
 
 ## onPistonPush
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - PistonBlockInstance
+  - TargetBlockInstance
 
 ## onFarmLandDecay
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - Actor
 
 ## onUseFrameBlock
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - Player
+  - BlockInstance
 
 ## onLiquidFlow
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - BlockInstance
+  - Target
+  - DimentionId
 
 ## onScoreChanged
 - 拦截可否：否
 - 回传数据：
-  - 未完善
-
-## onTick
-- 拦截可否：否
-- 回传数据：
-  - 未完善
+  - Player
+  - Score
+  - Objective
 
 ## onServerStarted
 - 拦截可否：否
 - 回传数据：
-  - 未完善
+  - 无
 
 ## onConsoleCmd
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
-  - 未完善
+  - Command
 
 ## onConsoleOutput
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
-  - 未完善
-
-## onMoneyAdd
-- 拦截可否：否
-- 回传数据：
-  - 未完善
-
-## onMoneyReduce
-- 拦截可否：否
-- 回传数据：
-  - 未完善
-
-## onMoneyTrans
-- 拦截可否：否
-- 回传数据：
-  - 未完善
-
-## onMoneySet
-- 拦截可否：否
-- 回传数据：
-  - 未完善
-
-## beforeMoneyAdd
-- 拦截可否：否
-- 回传数据：
-  - 未完善
-
-## beforeMoneyReduce
-- 拦截可否：否
-- 回传数据：
-  - 未完善
-
-## beforeMoneyTrans
-- 拦截可否：否
-- 回传数据：
-  - 未完善
-
-## beforeMoneySet
-- 拦截可否：否
-- 回传数据：
-  - 未完善
+  - Output
 
 ## onMobSpawn
 - 拦截可否：否
 - 回传数据：
-  - 未完善
-
+  - TypeName
+  - Pos
+  - DimentionId

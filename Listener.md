@@ -34,7 +34,7 @@
   - Player
 
 ## onPlayerCmd
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - Command
@@ -42,7 +42,7 @@
   - FullCode
 
 ## onChat
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - Message
@@ -65,26 +65,26 @@
   - IsSneaking
 
 ## onAttackEntity
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - Target
 
 ## onAttackBlock
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - BlockInstance
   - ItemStack
   - Player
 
 ## onUseItem
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - ItemStack
 
 ## onUseItemOn
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - ItemStack
@@ -92,20 +92,20 @@
   - Face
 
 ## onTakeItem
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - ItemEntity
   - ItemStack
 
 ## onDropItem
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - ItemStack
 
 ## onEat
-- 拦截可否：否
+- 拦截可否：是
 - 回传数据：
   - Player
   - FoodItem

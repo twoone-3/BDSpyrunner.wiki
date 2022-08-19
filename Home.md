@@ -5,7 +5,7 @@
 ## 👉用法
 - 下载并解压 Windows版本 [BDS](https://www.minecraft.net/en-us/download/server/bedrock)
 - 下载并安装 [LiteLoader](https://github.com/LiteLDev/LiteLoaderBDS/releases/latest)
-- 下载 [Python 3.7.9](https://www.python.org/ftp/python/3.7.9/python-3.7.9-amd64.exe)，安装时勾选 **Add Python to Path**
+- 下载并安装 [Python 3.10.6](https://www.python.org/ftp/python/3.10.6)，一般来说下载 `python-3.10.6-amd64.exe` 即可，安装时勾选 **Add Python to Path**
 - 下载 [BDSpyrunner.dll](https://github.com/twoone-3/BDSpyrunner/releases/latest)
 - 将 **BDSpyrunner.dll** 放入 **plugins** 文件夹
 - 安装完成，插件加载目录为 **plugins/py**，没有将会自动生成

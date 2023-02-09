@@ -406,7 +406,7 @@
 - 回传数据：
   - Output
 
-## onMobSpawn
+## onMobTrySpawn
 - 拦截可否：否
 - 回传数据：
   - TypeName
